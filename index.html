@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Augusto Baralo - Ingeniero Informático, Arquitecto de Soluciones IA y Líder de Backend. Especialista en plataformas conversacionales, WhatsApp multi-bot, OpenAI, LangChain y NestJS." />
+  <meta name="keywords" content="Augusto Baralo, Ingeniero Informático, AI Engineer, NestJS, OpenAI, LangChain, RAG, WhatsApp, Backend Lead, Argentina" />
+  <meta name="author" content="Augusto Baralo" />
+  <meta property="og:title" content="Augusto Baralo | AI Solutions Architect" />
+  <meta property="og:description" content="Ingeniero Informático especializado en IA y automatización escalable. Arquitecto de plataformas conversacionales multi-instancia." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abaralogmail.github.io" />
+  <link rel="canonical" href="https://abaralogmail.github.io" />
+  <meta property="og:image" content="assets/profile.png" />
+  <title>Augusto Baralo | AI Solutions Architect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">AB</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" id="nav-inicio">Inicio</a></li>
+        <li><a href="#about" id="nav-sobre">Sobre mí</a></li>
+        <li><a href="#skills" id="nav-skills">Skills</a></li>
+        <li><a href="#experience" id="nav-exp">Experiencia</a></li>
+        <li><a href="#achievements" id="nav-logros">Logros</a></li>
+        <li><a href="#contact" id="nav-contacto" class="nav-cta">Contacto</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Disponible para proyectos</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-name">Augusto Baralo</span>
+        <span class="hero-role">
+          <span id="typed-text"></span><span class="cursor">|</span>
+        </span>
+      </h1>
+      <p class="hero-description">
+        Ingeniero Informático con +15 años transformando ideas en sistemas escalables.
+        Especialista en <strong>IA Aplicada</strong>, plataformas conversacionales 
+        y arquitecturas backend de alta disponibilidad.
+      </p>
+      <div class="hero-actions">
+        <a href="#experience" class="btn btn-primary" id="btn-ver-trabajo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          Ver mi trabajo
+        </a>
+        <a href="mailto:abaralo@gmail.com" class="btn btn-secondary" id="btn-contactar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          Contactar
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Años de experiencia</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="60">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Mejora en FRT con IA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-target="1000">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Conversaciones/mes</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="profile-card">
+        <div class="profile-glow"></div>
+        <div class="profile-ring">
+          <img src="assets/profile.png" alt="Augusto Baralo - AI Solutions Architect" class="profile-img" id="profileImg" />
+        </div>
+        <div class="profile-tags">
+          <div class="tag tag-1"><span>🤖</span> OpenAI</div>
+          <div class="tag tag-2"><span>⚡</span> NestJS</div>
+          <div class="tag tag-3"><span>🔗</span> LangChain</div>
+          <div class="tag tag-4"><span>💬</span> WhatsApp API</div>
+          <div class="tag tag-5"><span>🔄</span> n8n</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// sobre mí</span>
+        <h2 class="section-title">Arquitecto de Soluciones <span class="gradient-text">Conversacionales</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-lead">
+            Con sólida formación en <strong>Ingeniería Informática (UNSTA)</strong> y más de 15 años en el sector tecnológico, 
+            me especializo en el diseño y orquestación de ecosistemas conversacionales de alta escala.
+          </p>
+          <p>
+            Actualmente lidero la evolución de <strong>MarIADono</strong>, una plataforma multi-instancia de 
+            automatización de WhatsApp en Ceridono, transformando arquitecturas legacy en sistemas modernos, 
+            reactivos y potenciados por IA.
+          </p>
+          <p>
+            Mi enfoque combina la <strong>robustez de la ingeniería de software</strong> con la agilidad 
+            de la IA moderna y la automatización de procesos, siempre con foco en el impacto real en el negocio.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item reveal-left">
+              <div class="highlight-icon">🎓</div>
+              <div>
+                <strong>Ing. Informático</strong>
+                <span>UNSTA - Santo Tomás de Aquino</span>
+              </div>
+            </div>
+            <div class="highlight-item reveal-left">
+              <div class="highlight-icon">📍</div>
+              <div>
+                <strong>Argentina</strong>
+                <span>Tucumán / Disponible remoto</span>
+              </div>
+            </div>
+            <div class="highlight-item reveal-left">
+              <div class="highlight-icon">🎸</div>
+              <div>
+                <strong>Música & Poesía</strong>
+                <span>Creatividad en cada proyecto</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card-wrapper reveal">
+          <div class="about-code-card">
+            <div class="code-header">
+              <div class="code-dot red"></div>
+              <div class="code-dot yellow"></div>
+              <div class="code-dot green"></div>
+              <span class="code-filename">perfil.ts</span>
+            </div>
+            <pre class="code-body"><code><span class="kw">const</span> <span class="var">augusto</span> = {
+  <span class="key">role</span>: <span class="str">"AI Solutions Architect"</span>,
+  <span class="key">location</span>: <span class="str">"Argentina 🇦🇷"</span>,
+  <span class="key">experience</span>: <span class="num">15</span> + <span class="str">" años"</span>,
+  <span class="key">stack</span>: [
+    <span class="str">"NestJS"</span>, <span class="str">"TypeScript"</span>,
+    <span class="str">"OpenAI"</span>, <span class="str">"LangChain"</span>,
+    <span class="str">"RAG"</span>, <span class="str">"n8n"</span>,
+    <span class="str">"WhatsApp API"</span>
+  ],
+  <span class="key">passions</span>: [
+    <span class="str">"IA Aplicada"</span>,
+    <span class="str">"Automatización"</span>,
+    <span class="str">"Música 🎸"</span>
+  ],
+  <span class="key">open_to_work</span>: <span class="bool">true</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SKILLS ═══════════════════════════════ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// habilidades</span>
+        <h2 class="section-title">Stack <span class="gradient-text">Técnico</span></h2>
+      </div>
+
+      <div class="skills-categories">
+
+        <div class="skill-category reveal">
+          <div class="category-header">
+            <div class="category-icon">🤖</div>
+            <h3>Ingeniería de IA</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill pill-ai">OpenAI</span>
+            <span class="pill pill-ai">LangChain</span>
+            <span class="pill pill-ai">RAG</span>
+            <span class="pill pill-ai">Embeddings</span>
+            <span class="pill pill-ai">Ollama</span>
+            <span class="pill pill-ai">Whisper</span>
+            <span class="pill pill-ai">DuckDB / SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="category-header">
+            <div class="category-icon">⚙️</div>
+            <h3>Backend & Datos</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill pill-backend">NestJS</span>
+            <span class="pill pill-backend">TypeScript</span>
+            <span class="pill pill-backend">Node.js (ESM)</span>
+            <span class="pill pill-backend">Sequelize</span>
+            <span class="pill pill-backend">Redis</span>
+            <span class="pill pill-backend">Express</span>
+            <span class="pill pill-backend">SQLite</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="category-header">
+            <div class="category-icon">🔄</div>
+            <h3>Automatización & DevOps</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill pill-ops">n8n</span>
+            <span class="pill pill-ops">PM2</span>
+            <span class="pill pill-ops">Docker</span>
+            <span class="pill pill-ops">GitHub Actions</span>
+            <span class="pill pill-ops">Git</span>
+            <span class="pill pill-ops">node-cron</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="category-header">
+            <div class="category-icon">💬</div>
+            <h3>Comunicaciones & Media</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill pill-media">Meta WhatsApp API</span>
+            <span class="pill pill-media">BuilderBot</span>
+            <span class="pill pill-media">Webhooks</span>
+            <span class="pill pill-media">SSE (Real-time)</span>
+            <span class="pill pill-media">FFmpeg</span>
+            <span class="pill pill-media">Sharp</span>
+            <span class="pill pill-media">PDF Processing</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="skills-bars reveal">
+        <h3 class="bars-title">Nivel de Expertise</h3>
+        <div class="bars-grid">
+          <div class="bar-item">
+            <div class="bar-label"><span>AI Engineering</span><span class="bar-pct">95%</span></div>
+            <div class="bar-track"><div class="bar-fill bar-fill-ai" data-width="95"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span>NestJS / TypeScript</span><span class="bar-pct">90%</span></div>
+            <div class="bar-track"><div class="bar-fill bar-fill-backend" data-width="90"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span>WhatsApp / Meta API</span><span class="bar-pct">92%</span></div>
+            <div class="bar-track"><div class="bar-fill bar-fill-ai" data-width="92"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span>Automatización (n8n)</span><span class="bar-pct">88%</span></div>
+            <div class="bar-track"><div class="bar-fill bar-fill-backend" data-width="88"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span>SQL / DuckDB</span><span class="bar-pct">85%</span></div>
+            <div class="bar-track"><div class="bar-fill bar-fill-ai" data-width="85"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-label"><span>DevOps / Docker</span><span class="bar-pct">78%</span></div>
+            <div class="bar-track"><div class="bar-fill bar-fill-backend" data-width="78"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ EXPERIENCE ═══════════════════════════════ -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// experiencia</span>
+        <h2 class="section-title">Trayectoria <span class="gradient-text">Profesional</span></h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot timeline-dot-active"></div>
+          <div class="timeline-period">
+            <span class="period-badge period-current">2023 – Actualidad</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-company">
+              <div class="company-logo company-logo-ceridono">C</div>
+              <div>
+                <h3 class="card-role">Líder de Backend & Especialista en IA</h3>
+                <p class="card-company-name">Ceridono — Proyecto MarIADono</p>
+              </div>
+            </div>
+            <ul class="card-achievements">
+              <li>
+                <span class="ach-icon">🏗️</span>
+                Arquitecto principal de <strong>MarIADono</strong>: plataforma integral de marketing y automatización vía WhatsApp.
+              </li>
+              <li>
+                <span class="ach-icon">🚀</span>
+                Migración crítica de Express/JS a <strong>NestJS/TypeScript</strong> (+60% mantenibilidad y escalabilidad).
+              </li>
+              <li>
+                <span class="ach-icon">🧠</span>
+                Diseño e implementación de pipelines de inferencia con <strong>LangChain y RAG</strong> sobre bases de conocimiento dinámicas.
+              </li>
+              <li>
+                <span class="ach-icon">💬</span>
+                Gestión multi-instancia con <strong>Meta Cloud API</strong>: cientos de conversaciones simultáneas.
+              </li>
+              <li>
+                <span class="ach-icon">📊</span>
+                Analítica avanzada con <strong>SQL/DuckDB</strong> para KPIs y reportes de ventas en tiempo real.
+              </li>
+              <li>
+                <span class="ach-icon">⚡</span>
+                Orquestación de servicios con <strong>n8n</strong> para despliegue sincronizado BE/FE.
+              </li>
+            </ul>
+            <div class="card-tags">
+              <span>NestJS</span><span>TypeScript</span><span>OpenAI</span>
+              <span>LangChain</span><span>RAG</span><span>WhatsApp API</span><span>n8n</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-period">
+            <span class="period-badge">2016 – 2018</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-company">
+              <div class="company-logo company-logo-censys">Cn</div>
+              <div>
+                <h3 class="card-role">Desarrollador de Software Bancario</h3>
+                <p class="card-company-name">CENSYS</p>
+              </div>
+            </div>
+            <ul class="card-achievements">
+              <li>
+                <span class="ach-icon">🏦</span>
+                Mantenimiento y optimización del <strong>Sistema Bancario IBS</strong>.
+              </li>
+              <li>
+                <span class="ach-icon">🗄️</span>
+                Gestión avanzada de <strong>procedimientos almacenados</strong> y optimización de consultas SQL críticas.
+              </li>
+            </ul>
+            <div class="card-tags">
+              <span>SQL</span><span>Banking Core</span><span>Stored Procedures</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-period">
+            <span class="period-badge">2008 – 2014</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-company">
+              <div class="company-logo company-logo-ici">ICI</div>
+              <div>
+                <h3 class="card-role">Docente & Mentor Técnico</h3>
+                <p class="card-company-name">ICI – Instituto de Capacitación Integral</p>
+              </div>
+            </div>
+            <ul class="card-achievements">
+              <li>
+                <span class="ach-icon">📚</span>
+                Dictado de cursos de <strong>Operador de PC</strong> (nivel básico y avanzado).
+              </li>
+              <li>
+                <span class="ach-icon">🎓</span>
+                Especialización en <strong>herramientas de productividad</strong> y sistemas operativos.
+              </li>
+            </ul>
+            <div class="card-tags">
+              <span>Docencia</span><span>Mentoría</span><span>Windows/Office</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-period">
+            <span class="period-badge">2007 – 2010</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-company">
+              <div class="company-logo company-logo-noa">N</div>
+              <div>
+                <h3 class="card-role">QA Programmer & Process Engineer</h3>
+                <p class="card-company-name">NOA Software Services</p>
+              </div>
+            </div>
+            <ul class="card-achievements">
+              <li>
+                <span class="ach-icon">🧪</span>
+                Testing integral de la herramienta financiera <strong>Taxport</strong>.
+              </li>
+              <li>
+                <span class="ach-icon">🔧</span>
+                Desarrollo de <strong>plugins y scripting</strong> en AQdevTeam para mejora continua de calidad.
+              </li>
+            </ul>
+            <div class="card-tags">
+              <span>QA</span><span>Testing</span><span>Scripting</span><span>FinTech</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-period">
+            <span class="period-badge">2006 – 2007</span>
+          </div>
+          <div class="timeline-card">
+            <div class="card-company">
+              <div class="company-logo company-logo-tanggo">T</div>
+              <div>
+                <h3 class="card-role">Desarrollador de Software</h3>
+                <p class="card-company-name">TANGGO</p>
+              </div>
+            </div>
+            <ul class="card-achievements">
+              <li>
+                <span class="ach-icon">🏨</span>
+                Creación y despliegue del <strong>módulo de facturación</strong> para complejos hoteleros.
+              </li>
+            </ul>
+            <div class="card-tags">
+              <span>Desarrollo</span><span>Facturación</span><span>Hotelería</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Education -->
+      <div class="education-card reveal">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-info">
+          <h3>Ingeniería Informática</h3>
+          <p>UNSTA – Universidad Nacional Santo Tomás de Aquino</p>
+          <span class="edu-period">2003 – 2008</span>
+        </div>
+        <div class="edu-badge">Graduado</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ACHIEVEMENTS ═══════════════════════════════ -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// logros</span>
+        <h2 class="section-title">Impacto <span class="gradient-text">Demostrable</span></h2>
+      </div>
+
+      <div class="achievements-grid">
+
+        <div class="achievement-card reveal">
+          <div class="ach-number">01</div>
+          <div class="ach-icon-big">🏗️</div>
+          <h3>Arquitectura Multi-Bot Escalable</h3>
+          <p>Diseño e implementación de plataformas multi-instancia en Node.js para WhatsApp, gestionando <strong>miles de conversaciones mensuales</strong> con alta disponibilidad.</p>
+          <div class="ach-metric">
+            <span class="metric-value">1000+</span>
+            <span class="metric-label">conv/mes</span>
+          </div>
+        </div>
+
+        <div class="achievement-card reveal">
+          <div class="ach-number">02</div>
+          <div class="ach-icon-big">🤖</div>
+          <h3>IA Aplicada con Foco en ROI</h3>
+          <p>Liderazgo en integración productiva de modelos LLM (OpenAI, Ollama, LangChain) con <strong>RAG y clasificación avanzada de intenciones</strong>.</p>
+          <div class="ach-metric">
+            <span class="metric-value">-60%</span>
+            <span class="metric-label">en FRT</span>
+          </div>
+        </div>
+
+        <div class="achievement-card reveal">
+          <div class="ach-number">03</div>
+          <div class="ach-icon-big">🔄</div>
+          <h3>Orquestación & Automatización</h3>
+          <p>Flujos de automatización complejos conectando canales conversacionales con CRMs y backoffice. <strong>Eliminación de cuellos de botella operativos</strong>.</p>
+          <div class="ach-metric">
+            <span class="metric-value">100%</span>
+            <span class="metric-label">trazabilidad</span>
+          </div>
+        </div>
+
+        <div class="achievement-card reveal">
+          <div class="ach-number">04</div>
+          <div class="ach-icon-big">📊</div>
+          <h3>Calidad & Observabilidad</h3>
+          <p>Implementación de estándares QA con <strong>logging estructurado y dashboards de monitoreo en tiempo real</strong> para garantizar robustez del sistema.</p>
+          <div class="ach-metric">
+            <span class="metric-value">0</span>
+            <span class="metric-label">downtime crítico</span>
+          </div>
+        </div>
+
+        <div class="achievement-card reveal">
+          <div class="ach-number">05</div>
+          <div class="ach-icon-big">🚀</div>
+          <h3>Modernización Tecnológica</h3>
+          <p>Migración exitosa de arquitectura Express/JS legacy a <strong>NestJS/TypeScript modular</strong>, mejorando mantenibilidad y escalabilidad.</p>
+          <div class="ach-metric">
+            <span class="metric-value">+60%</span>
+            <span class="metric-label">escalabilidad</span>
+          </div>
+        </div>
+
+        <div class="achievement-card reveal">
+          <div class="ach-number">06</div>
+          <div class="ach-icon-big">🎓</div>
+          <h3>Transferencia de Conocimiento</h3>
+          <p>Trayectoria como <strong>docente y mentor técnico</strong> facilitando la adopción de nuevas tecnologías en equipos de negocio y técnicos.</p>
+          <div class="ach-metric">
+            <span class="metric-value">6+</span>
+            <span class="metric-label">años enseñando</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+  <section id="contact">
+    <div class="contact-bg-orb contact-orb-1"></div>
+    <div class="contact-bg-orb contact-orb-2"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// contacto</span>
+        <h2 class="section-title">Trabajemos <span class="gradient-text">Juntos</span></h2>
+        <p class="contact-subtitle">
+          ¿Tienes un proyecto de IA, automatización o backend que escalar? 
+          Hablemos.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-links reveal">
+          <a href="mailto:abaralo@gmail.com" class="contact-link" id="link-email">
+            <div class="contact-link-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div class="contact-link-info">
+              <strong>Email</strong>
+              <span>abaralo@gmail.com</span>
+            </div>
+            <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
+          </a>
+
+          <a href="https://www.linkedin.com/in/augusto-baralo-33a9a89" target="_blank" rel="noopener" class="contact-link" id="link-linkedin">
+            <div class="contact-link-icon contact-link-icon-li">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="contact-link-info">
+              <strong>LinkedIn</strong>
+              <span>augusto-baralo-33a9a89</span>
+            </div>
+            <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
+          </a>
+
+          <a href="https://www.instagram.com/augustobaralo/" target="_blank" rel="noopener" class="contact-link" id="link-instagram">
+            <div class="contact-link-icon contact-link-icon-ig">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </div>
+            <div class="contact-link-info">
+              <strong>Instagram</strong>
+              <span>@augustobaralo</span>
+            </div>
+            <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
+          </a>
+
+          <a href="https://www.facebook.com/augusto.baralo/" target="_blank" rel="noopener" class="contact-link" id="link-facebook">
+            <div class="contact-link-icon contact-link-icon-fb">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </div>
+            <div class="contact-link-info">
+              <strong>Facebook</strong>
+              <span>augusto.baralo</span>
+            </div>
+            <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="contact-form-wrapper reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Nombre</label>
+              <input type="text" id="contact-name" name="name" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="tu@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Mensaje</label>
+              <textarea id="contact-message" name="message" placeholder="Cuéntame sobre tu proyecto..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="btn-enviar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              Enviar Mensaje
+            </button>
+            <p class="form-note">* Se abrirá tu cliente de correo predeterminado</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-name">AB</span>
+          <span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-tagline">Arquitecto de Plataformas Conversacionales e IA</p>
+        <p class="footer-copy">© 2026 Augusto Baralo · Hecho con 💙 en Argentina 🇦🇷</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
